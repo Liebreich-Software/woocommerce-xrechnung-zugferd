@@ -1,10 +1,17 @@
 # Changelog
 
+## 1.0.1 — 2026-12-30
+- Harmonized in-plugin admin dashboard (`admin/views/dashboard.php`), plan definitions (`includes/class-lwer-license.php`), `readme.txt`, and `PRIVACY_AND_SECURITY.md` to transparent EUR final prices (`199 € / 499 € / 1.199 €/Jahr`, Endpreis gemäß § 19 UStG) pointing directly to `https://liebreichsoftware.com/de/woocommerce-xrechnung-plugin/` for instant offline Ed25519 `LWER1` Pro key activation.
+
 ## 1.0.0 — 2026-12-30
-- Erste öffentliche Veröffentlichung für die deutsche B2B-E-Rechnungspflicht ab `01.01.2027`.
-- Deterministischer XRechnung 3.0.2 (UBL 2.1 Rechnung & Gutschrift `381`) und ZUGFeRD 2.3 / EN 16931 (UN/CEFACT CII) XML-Generator auf Basis von nativem PHP `DOMDocument`.
-- Exakte Integer-Cent-/bcmath-Arithmetik gegen Rundungsabweichungen (`BR-CO-10`–`17`, `BR-S-08`/`09`).
-- Unterstützung für Regelbesteuerung (`19 %` / `7 %` / `0 %`), Reverse Charge (`Cat AE`), EU-Innergemeinschaftlich (`Cat K` inkl. `BG-15`) und **Kleinunternehmer (`§ 19 UStG`, `Cat E` / `VATEX-EU-O` / `Percent=0` / `BR-CO-26`)**.
-- Lokaler PHP EN-16931-Pre-Flight-Validator (`LIBXML_NONET`, XXE/DTD-Sperre, IBAN Mod-97, `UNCL-REC20`).
-- Volle WooCommerce HPOS- (`custom_order_tables`) und Block-Checkout-Kompatibilität inkl. `Leitweg-ID (BT-10)` & `USt-IdNr.`.
-- Optionale Pro-Erweiterung: DATEV `EXTF v700/21` Buchungsstapel CSV/ZIP (CWE-1236-geschützt), fail-closed E-Mail-Auto-Anhang, `lwer_zugferd_pdf_bytes` PDF/A-3-Hook, RAM-only Eingangs-XML-Prüfer und Ed25519 GoBD-Siegel.
+- Initial staged release ahead of the January 1, 2027 German B2B E-Rechnung legal mandate.
+- Added deterministic XRechnung 3.0.2 (UBL 2.1 Invoice & CreditNote 381) and ZUGFeRD 2.3 / EN 16931 (UN/CEFACT CII) generator (`includes/class-lwer-xml-generator.php`).
+- Added exact integer-cent / `bcmath` arithmetic helper (`includes/class-lwer-money.php`).
+- Added regular VAT (19%/7%/0%), Reverse Charge (`AE` / `VATEX-EU-AE`), EU Intra-Community (`K` / `VATEX-EU-IC`), and German Kleinunternehmer (`§ 19 UStG` Cat `E` / `VATEX-EU-O` with `Percent=0` & `BT-30`) support.
+- Added local PHP EN 16931 pre-flight validator (`includes/class-lwer-validator.php`) with XXE/DTD/`LIBXML_NONET` hardening.
+- Added WooCommerce Classic & Block Checkout B2B fields (`includes/class-lwer-checkout.php`) with HPOS compatibility (`custom_order_tables` & `cart_checkout_blocks`).
+- Added Pro `"Completed"` email auto-attach with fail-closed validation and `lwer_zugferd_pdf_bytes` PDF/A-3 hook (`includes/class-lwer-email-hook.php`).
+- Added Pro DATEV `EXTF` Buchungsstapel CSV + ZIP batch export, CWE-1236 neutralization, SHA-256 + Ed25519 GoBD seal, and keypair overwrite protection (`includes/class-lwer-datev-export.php`).
+- Added Freemius MoR adapter + offline Ed25519 `LWER1` license verification (`includes/class-lwer-license.php`).
+- Added 4-Persona WP Admin dashboard under **WooCommerce → E-Rechnung** and optional Gutenberg block `liebreich-woo-erechnung/b2b-notice`.
+- Added WP.org asset generator (`scripts/generate_wporg_assets.py`), 8 WP.org PNGs, `tests/run_tests.php`, `tests/validate_php_static.py`, `tests/test_js_utils.mjs`, and `tests/test_generated_xml_vs_kosit.py`.
