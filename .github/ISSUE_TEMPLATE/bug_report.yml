@@ -1,0 +1,25 @@
+name: Bug Report
+description: Fehler bei XML-Generierung, Checkout-Feldern oder HPOS melden
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: WordPress / WooCommerce / PHP Version
+      placeholder: "z. B. WP 7.2 / WC 11.4 (HPOS aktiv) / PHP 8.3"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Bitte ausschließlich anonymisierte Musterdaten angeben — KEINE echten Kunden- oder Steuerdaten!
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartetes vs. tatsächliches Verhalten (inkl. KoSIT-Regelcode falls vorhanden)
+    validations:
+      required: true

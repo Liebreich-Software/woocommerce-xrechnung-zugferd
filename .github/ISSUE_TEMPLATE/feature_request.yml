@@ -1,0 +1,12 @@
+name: Feature Request
+description: Neue Funktion, ERP-Export oder Checkout-Integration vorschlagen
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: Welche Funktion würde Ihrem WooCommerce-Shop oder Ihrer Agentur helfen?
+      placeholder: "z. B. zusätzlicher PDF/A-3-Filter, sevDesk-/lexoffice-Export, Multi-Währung"
+    validations:
+      required: true
