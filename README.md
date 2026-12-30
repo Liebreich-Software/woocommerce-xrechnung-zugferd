@@ -14,17 +14,17 @@
 
 ---
 
-## Sofort installieren (`v1.0.1` Free Core · `0 €` · GPLv2+)
+## Sofort installieren (`v1.0.2` Free Core · `0 €` · GPLv2+)
 
-Laden Sie das signierte/geprüfte WordPress-Plugin-Archiv direkt aus [GitHub Releases](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/tag/v1.0.1):
+Laden Sie das signierte/geprüfte WordPress-Plugin-Archiv direkt aus [GitHub Releases](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/tag/v1.0.2):
 
-1. **ZIP laden:** [`liebreich-woo-erechnung-1.0.1.zip`](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.1/liebreich-woo-erechnung-1.0.1.zip) (+ [`SHA256SUMS.txt`](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.1/SHA256SUMS.txt))
+1. **ZIP laden:** [`liebreich-woo-erechnung-1.0.2.zip`](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.2/liebreich-woo-erechnung-1.0.2.zip) (+ [`SHA256SUMS.txt`](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.2/SHA256SUMS.txt))
 2. **In WordPress hochladen:** **Plugins → Neues Plugin hinzufügen → Plugin hochladen** → ZIP auswählen → **Jetzt installieren** → **Aktivieren**
-3. **In 60 Sekunden einrichten:** **WooCommerce → E-Rechnung** → Verkäuferprofil ausfüllen (Regelbesteuerung oder Kleinunternehmer `§ 19 UStG`) → **XML Test & Orders** testen.
+3. **In 60 Sekunden einrichten:** **WooCommerce → E-Rechnung** → Verkäuferprofil ausfüllen (Regelbesteuerung oder Kleinunternehmer `§ 19 UStG`) → **XML Test & Orders** testen. Optionaler Pro-`LWER1`-Lizenzschlüssel aktiviert sofort offline ohne `wp-config.php`-Änderung.
 
 ```bash
-curl -fsSLO https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.1/liebreich-woo-erechnung-1.0.1.zip
-curl -fsSLO https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.1/SHA256SUMS.txt
+curl -fsSLO https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.2/liebreich-woo-erechnung-1.0.2.zip
+curl -fsSLO https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.2/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt
 ```
 

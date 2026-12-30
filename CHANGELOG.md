@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 — 2026-12-30
+- Pinned the official Liebreich Software production Ed25519 public verification key (`LWER_License::DEFAULT_PUBLIC_KEY_HEX`, matching `https://liebreichsoftware.com/api/v1/pro-license/pubkey`) in `includes/class-lwer-license.php` so paid `LWER1` Pro keys activate out of the box with zero `wp-config.php` edits (preserving `LWER_LICENSE_PUBLIC_KEY_HEX` and filter overrides).
+
 ## 1.0.1 — 2026-12-30
 - Harmonized in-plugin admin dashboard (`admin/views/dashboard.php`), plan definitions (`includes/class-lwer-license.php`), `readme.txt`, and `PRIVACY_AND_SECURITY.md` to transparent EUR final prices (`199 € / 499 € / 1.199 €/Jahr`, Endpreis gemäß § 19 UStG) pointing directly to `https://liebreichsoftware.com/de/woocommerce-xrechnung-plugin/` for instant offline Ed25519 `LWER1` Pro key activation.
 
