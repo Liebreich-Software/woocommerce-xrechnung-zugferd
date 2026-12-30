@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 — 2026-12-30
+- Fixed PHP 8.3 DATEV EXTF `Belegdatum` formatting bug (`$dm[3].$dm[2]` -> `$dm[2].$dm[1]`, exact `DDMM`, zero `Undefined array key 3` warning) in `includes/class-lwer-datev-export.php`.
+- Added `serialize_clean_xml()` using `LIBXML_NONET | LIBXML_NSCLEAN` in `includes/class-lwer-xml-generator.php` to strip redundant inline `xmlns:cbc` declarations on generated UBL 2.1 XML (`6/6` real PHP XMLs verified against live KoSIT `v1.6.3`: `valid=true`, `accepted=true`, `errors=0`).
+- Fixed stale test expectation (`147.02` -> `147.42`) in `tests/run_tests.php`.
+
 ## 1.0.2 — 2026-12-30
 - Pinned the official Liebreich Software production Ed25519 public verification key (`LWER_License::DEFAULT_PUBLIC_KEY_HEX`, matching `https://liebreichsoftware.com/api/v1/pro-license/pubkey`) in `includes/class-lwer-license.php` so paid `LWER1` Pro keys activate out of the box with zero `wp-config.php` edits (preserving `LWER_LICENSE_PUBLIC_KEY_HEX` and filter overrides).
 
