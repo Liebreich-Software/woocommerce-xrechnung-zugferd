@@ -44,17 +44,17 @@ jobs:
           print(f"PASS: repo docs, GPLv2 LICENSE, {len(pngs)} valid PNGs, 0 secret/path leaks.")
           PY
 
-      - name: Download & verify v1.0.3 release ZIP, run php -l & zero-telemetry guard
+      - name: Download & verify v1.0.4 release ZIP, run php -l & zero-telemetry guard
         run: |
           set -euo pipefail
-          BASE="https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.3"
+          BASE="https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/releases/download/v1.0.4"
           TMPD="$(mktemp -d)"
           trap 'rm -rf "${TMPD}"' EXIT
           curl -fsSL "${BASE}/SHA256SUMS.txt" -o "${TMPD}/SHA256SUMS.txt"
-          curl -fsSL "${BASE}/liebreich-woo-erechnung-1.0.3.zip" -o "${TMPD}/liebreich-woo-erechnung-1.0.3.zip"
+          curl -fsSL "${BASE}/liebreich-woo-erechnung-1.0.4.zip" -o "${TMPD}/liebreich-woo-erechnung-1.0.4.zip"
           (cd "${TMPD}" && sha256sum -c SHA256SUMS.txt)
           mkdir -p "${TMPD}/unpacked"
-          python3 - "${TMPD}/liebreich-woo-erechnung-1.0.3.zip" "${TMPD}/unpacked" <<'PY'
+          python3 - "${TMPD}/liebreich-woo-erechnung-1.0.4.zip" "${TMPD}/unpacked" <<'PY'
           import sys, zipfile
           with zipfile.ZipFile(sys.argv[1]) as zf:
               assert zf.testzip() is None, "Corrupt ZIP"

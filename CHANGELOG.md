@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4 — 2026-12-31
+- **Fix (P0):** Cleared `BU-Schlüssel` (`""`) on standard DATEV Automatik-Konten (`8400`/`8300` SKR03, `4400`/`4300` SKR04) instead of Vorsteuer keys `9`/`8` (`#REW00305`) in `includes/class-lwer-datev-export.php`.
+- **Fix (P0):** Replaced timezone-sensitive `strtotime()`/`gmdate()` calls in `includes/class-lwer-datev-export.php`, `admin/class-lwer-admin.php`, and `includes/class-lwer-xml-generator.php` with `DateTimeImmutable::createFromFormat('!Y-m-d', ..., new DateTimeZone('UTC'))` (`2026-12` -> `20261231`, `2026-12-31 + 14d` -> `2027-01-14`).
+- **Fix (P0):** Removed silent `sample_invoice_data()` fallback from `LWER_Admin::load_period_invoices()` so empty periods never pollute real Steuerberater CSV/ZIP exports with fake `Muster Handel GmbH` invoices.
+- **Fix (P1):** Mapped `K` (EU IC) to `8125`/`4125` and `AE` (Reverse Charge) to `8336`/`4336` (SKR03/SKR04, not `8195`), aligned SKR04 § 19 default to `4195`, and left numeric EXTF v700 header/amount/account/date fields unquoted.
+
 ## 1.0.3 — 2026-12-30
 - Fixed PHP 8.3 DATEV EXTF `Belegdatum` formatting bug (`$dm[3].$dm[2]` -> `$dm[2].$dm[1]`, exact `DDMM`, zero `Undefined array key 3` warning) in `includes/class-lwer-datev-export.php`.
 - Added `serialize_clean_xml()` using `LIBXML_NONET | LIBXML_NSCLEAN` in `includes/class-lwer-xml-generator.php` to strip redundant inline `xmlns:cbc` declarations on generated UBL 2.1 XML (`6/6` real PHP XMLs verified against live KoSIT `v1.6.3`: `valid=true`, `accepted=true`, `errors=0`).
