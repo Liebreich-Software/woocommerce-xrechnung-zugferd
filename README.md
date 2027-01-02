@@ -85,3 +85,5 @@ Für IT-Security-, Einkaufs- oder Agentur-Freigaben stehen alle Nachweise direkt
 - **Security-Policy & direkter Support:** [SECURITY.md](SECURITY.md) · `support@liebreichsoftware.com` · [liebreichsoftware.com/security.html](https://liebreichsoftware.com/security.html)
 
 © 2027 Liebreich Software · Engineered in Germany (Endpreise gemäß § 19 UStG; keine Rechts- oder Steuerberatung gemäß § 2 RDG / StBerG).
+
+- **Empirische KoSIT v1.6.3 Validator-Benchmark-Studie (`XPTY0004` & Blindspots):** [liebreichsoftware.com/studien/kosit-xrechnung-2027-validator-benchmark/](https://liebreichsoftware.com/studien/kosit-xrechnung-2027-validator-benchmark/)
