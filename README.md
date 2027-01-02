@@ -72,3 +72,16 @@ Alle Direktpreise von Liebreich Software sind **Endpreise in Euro gemäß § 19 
 - **100 % lokal (`0` Cloud-Upload):** Keine Übertragung von Bestell- oder Rechnungsdaten an externe Server, keine Tracking-Scripts, keine externen CDNs. Details in [PRIVACY_AND_SECURITY.md](PRIVACY_AND_SECURITY.md) & [SECURITY.md](SECURITY.md).
 - **Bug-Reports & Funktionswünsche:** [GitHub Issues](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd/issues) oder `support@liebreichsoftware.com`.
 - **Rechtshinweis (`§ 2 RDG`):** Deterministisches technisches Software-Werkzeug. Keine Rechts- oder Steuerberatung (`§ 2 RDG` / StBerG); ersetzt weder den amtlichen KoSIT-Validator noch Ihren Steuerberater.
+---
+
+## Enterprise-Sicherheitsnachweise, Zero-Egress-Trust-Pack & Agentur-Partner-Kit
+
+Für IT-Security-, Einkaufs- oder Agentur-Freigaben stehen alle Nachweise direkt als 1-Klick-Download bereit:
+
+- **1-Seiten Zero-Egress-Sicherheits- & DSGVO-AVV-Nachweis (PDF):** [liebreich-zero-egress-security-avv-2027.pdf](https://liebreichsoftware.com/assets/docs/liebreich-zero-egress-security-avv-2027.pdf)
+- **2-Seiten Enterprise CAIQ-Lite v4.0.3 (PDF):** [liebreich-enterprise-caiq-lite-2027.pdf](https://liebreichsoftware.com/assets/docs/liebreich-enterprise-caiq-lite-2027.pdf)
+- **CycloneDX 1.5 SBOM-Index — 40 Artefakte (JSON):** [liebreich-sbom-index-2027.json](https://liebreichsoftware.com/assets/docs/liebreich-sbom-index-2027.json)
+- **1-Seiten B2B2B Agentur-, ERP- & White-Label-Partner-Kit (PDF):** [liebreich-b2b2b-agency-api-partner-kit-2027.pdf](https://liebreichsoftware.com/assets/docs/liebreich-b2b2b-agency-api-partner-kit-2027.pdf)
+- **Security-Policy & direkter Support:** [SECURITY.md](SECURITY.md) · `support@liebreichsoftware.com` · [liebreichsoftware.com/security.html](https://liebreichsoftware.com/security.html)
+
+© 2027 Liebreich Software · Engineered in Germany (Endpreise gemäß § 19 UStG; keine Rechts- oder Steuerberatung gemäß § 2 RDG / StBerG).
